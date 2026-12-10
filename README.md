@@ -1,4 +1,6 @@
-# bbchannel·witch 发布包
+# 该项目已停止维护
+
+## bbchannel·witch 发布包
 
 这个仓库只放打包好的程序（zip）和更新日志，**源码不在这里**。
 
